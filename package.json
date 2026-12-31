@@ -1,5 +1,5 @@
 {
-  "name": "geobd",
+  "name": "@shaonkabir8/geobd",
   "version": "1.0.0",
   "description": "Strictly typed, zero-dependency Bangladesh administrative data: divisions, districts, upazilas, thanas, unions, city corporations, wards, pourashava and union localities, and villages, with coordinates and bilingual search.",
   "license": "MIT",
